@@ -1,0 +1,51 @@
+customer_id,first_name,last_name,email,phone,city,state,signup_date,updated_at
+1021,Priya,Das,priya.das68@yahoo.in,+91 7840954425,Delhi,Delhi,2026-05-19,2026-11-02 14:59:33
+1037,Asha,Mishra,asha.mishra69@yahoo.in,+91 7850779486,Hyderabad,Telangana,2026-04-10,2026-11-02 16:51:34
+1050,Divya,Nair,divya.nair70@yahoo.in,+91 8838457070,Chandigarh,Chandigarh,2026-07-15,2026-11-02 09:59:42
+1063,Divya,Mehta,divya.mehta19@yahoo.in,+91 8799579688,Lucknow,Uttar Pradesh,2025-02-07,2026-11-02 22:28:39
+1077,Ananya,Gupta,ananya.gupta58@yahoo.in,+91 9558941982,Jaipur,Rajasthan,2025-06-06,2026-11-02 17:38:16
+1103,Kabir,Mishra,kabir.mishra950@gmail.com,+91 7520569001,Bengaluru,Karnataka,2025-11-30,2026-11-02 16:04:06
+1118,Ananya,Patel,ananya.patel51@gmail.com,+91 8891615016,Delhi,Delhi,2026-09-09,2026-11-02 20:54:44
+1120,Suresh,Iyer,suresh.iyer41@gmail.com,+91 9192657934,Bengaluru,Karnataka,2026-06-24,2026-11-02 21:55:14
+1130,Anika,Rao,anika.rao31@yahoo.in,+91 8139549192,Chandigarh,Chandigarh,2026-04-01,2026-11-02 18:14:07
+1161,Vivaan,Bansal,vivaan.bansal70@outlook.com,+91 7507275799,Pune,Maharashtra,2025-12-25,2026-11-02 13:03:37
+1184,Krishna,Banerjee,krishna.banerjee45@gmail.com,+91 7532164253,Chennai,Tamil Nadu,2026-03-06,2026-11-02 09:57:09
+1203,Vivaan,Das,vivaan.das96@gmail.com,+91 6492853874,Chennai,Tamil Nadu,2025-03-28,2026-11-02 12:56:59
+1262,Kabir,Kapoor,kabir.kapoor58@outlook.com,+91 9409305312,Delhi,Delhi,2025-02-02,2026-11-02 06:46:55
+1286,Aadhya,Agarwal,aadhya.agarwal184@gmail.com,+91 7586074502,Kolkata,West Bengal,2025-01-25,2026-11-02 15:32:04
+1288,Ishaan,Rao,ishaan.rao98@yahoo.in,+91 6806008300,Chandigarh,Chandigarh,2025-04-24,2026-11-02 22:56:05
+1289,Kabir,Mehta,kabir.mehta30@yahoo.in,+91 7811621107,Indore,Madhya Pradesh,2025-09-27,2026-11-02 08:08:26
+1293,Amit,Bansal,amit.bansal249@gmail.com,+91 7865134546,Chandigarh,Chandigarh,2026-07-23,2026-11-02 15:23:31
+1327,Rohan,Kapoor,rohan.kapoor94@yahoo.in,+91 7494044344,Jaipur,Rajasthan,2025-02-02,2026-11-02 12:44:52
+1366,Pooja,Joshi,pooja.joshi5@outlook.com,+91 7316227949,Pune,Maharashtra,2024-12-19,2026-11-02 14:00:19
+1390,Vikram,Gupta,vikram.gupta11@yahoo.in,+91 9522259422,Bengaluru,Karnataka,2026-04-06,2026-11-02 08:39:47
+1394,Sneha,Malhotra,sneha.malhotra74@gmail.com,+91 6633588588,Hyderabad,Telangana,2026-07-31,2026-11-02 20:15:23
+1397,Priya,Iyer,priya.iyer570@gmail.com,+91 6436124720,Ahmedabad,Gujarat,2026-10-25,2026-11-02 15:42:47
+1404,Aarav,Kulkarni,aarav.kulkarni93@outlook.com,+91 8961064419,Hyderabad,Telangana,2026-05-16,2026-11-02 21:30:41
+1407,Arjun,Patel,arjun.patel30@outlook.com,+91 8859073018,Lucknow,Uttar Pradesh,2026-05-21,2026-11-02 19:34:11
+1422,Anika,Sharma,anika.sharma73@gmail.com,+91 6812845443,Delhi,Delhi,2025-09-24,2026-11-02 15:29:33
+1447,Vikram,Reddy,vikram.reddy42@yahoo.in,+91 9216423640,Ahmedabad,Gujarat,2025-12-19,2026-11-02 21:07:33
+1457,Aadhya,Banerjee,aadhya.banerjee86@gmail.com,+91 6403444978,Jaipur,Rajasthan,2026-01-24,2026-11-02 20:01:58
+1460,Vivaan,Rao,vivaan.rao59@outlook.com,+91 7579825521,Mumbai,Maharashtra,2026-06-29,2026-11-02 14:46:11
+1473,Sneha,Reddy,sneha.reddy28@outlook.com,+91 9129638743,Lucknow,Uttar Pradesh,2026-06-16,2026-11-02 14:46:15
+1481,Krishna,Singh,krishna.singh376@gmail.com,+91 6647403717,Delhi,Delhi,2026-06-07,2026-11-02 16:58:24
+1501,Ananya,Iyer,ananya.iyer57@outlook.com,+91 6182303659,Ahmedabad,Gujarat,2026-11-02,2026-11-02 09:38:05
+1502,Aadhya,Kulkarni,aadhya.kulkarni51@yahoo.in,+91 7421865254,Indore,Madhya Pradesh,2026-11-02,2026-11-02 14:49:52
+1503,Myra,Iyer,myra.iyer70@yahoo.in,+91 7411122886,Jaipur,Rajasthan,2026-11-02,2026-11-02 08:59:46
+1504,Divya,Singh,divya.singh31@yahoo.in,+91 8398095980,Indore,Madhya Pradesh,2026-11-02,2026-11-02 21:54:27
+1505,Amit,Bansal,amit.bansal95@outlook.com,+91 6466815895,Pune,Maharashtra,2026-11-02,2026-11-02 17:36:44
+1506,Neha,Mehta,neha.mehta34@yahoo.in,+91 8812049928,Mumbai,Maharashtra,2026-11-02,2026-11-02 18:45:19
+1507,Aarav,Mishra,aarav.mishra69@gmail.com,+91 7829384640,Lucknow,Uttar Pradesh,2026-11-02,2026-11-02 21:47:37
+1508,Sai,Das,sai.das60@yahoo.in,+91 7358502660,Mumbai,Maharashtra,2026-11-02,2026-11-02 18:12:55
+1509,Suresh,Reddy,suresh.reddy49@outlook.com,+91 7675800661,Jaipur,Rajasthan,2026-11-02,2026-11-02 06:13:04
+1510,Pari,Gupta,pari.gupta61@yahoo.in,+91 6392691451,Jaipur,Rajasthan,2026-11-02,2026-11-02 14:28:07
+1511,Ananya,Malhotra,ananya.malhotra73@outlook.com,+91 8408621694,Jaipur,Rajasthan,2026-11-02,2026-11-02 10:38:41
+1512,Vivaan,Patel,vivaan.patel20@yahoo.in,+91 6187055168,Hyderabad,Telangana,2026-11-02,2026-11-02 10:38:54
+1513,Kabir,Sharma,kabir.sharma55@gmail.com,+91 9325483513,Bengaluru,Karnataka,2026-11-02,2026-11-02 22:24:28
+1514,Reyansh,Singh,reyansh.singh80@gmail.com,+91 7419584775,Pune,Maharashtra,2026-11-02,2026-11-02 06:45:40
+1515,Anika,Rao,anika.rao14@gmail.com,+91 6234586679,Pune,Maharashtra,2026-11-02,2026-11-02 11:17:25
+1516,Arjun,Reddy,arjun.reddy90@yahoo.in,+91 6460983717,Pune,Maharashtra,2026-11-02,2026-11-02 06:36:16
+1517,Deepak,Bansal,deepak.bansal70@gmail.com,+91 8235665489,Ahmedabad,Gujarat,2026-11-02,2026-11-02 16:55:06
+1518,Priya,Sharma,priya.sharma4@yahoo.in,+91 9990889604,Mumbai,Maharashtra,2026-11-02,2026-11-02 20:02:08
+1519,Vikram,Kulkarni,vikram.kulkarni32@yahoo.in,+91 6524065659,Kolkata,West Bengal,2026-11-02,2026-11-02 11:14:14
+1520,Meera,Banerjee,meera.banerjee85@outlook.com,+91 8925511395,Hyderabad,Telangana,2026-11-02,2026-11-02 06:44:46

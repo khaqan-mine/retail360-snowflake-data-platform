@@ -1,0 +1,61 @@
+product_id,product_name,category,brand,unit_price,updated_at
+101,Wireless Earbuds,Electronics,boAt,1799.00,2026-10-15 09:00:00
+102,Smart Watch,Electronics,Noise,2499.00,2026-10-15 09:00:00
+103,Power Bank 20000mAh,Electronics,Mi,1499.00,2026-10-15 09:00:00
+104,Bluetooth Speaker,Electronics,JBL,3999.00,2026-10-15 09:00:00
+105,USB-C Charger 65W,Electronics,Anker,2199.00,2026-10-15 09:00:00
+106,Laptop Stand,Electronics,AmazonBasics,999.00,2026-10-15 09:00:00
+107,Mechanical Keyboard,Electronics,Redragon,3299.00,2026-10-15 09:00:00
+108,Wireless Mouse,Electronics,Logitech,799.00,2026-10-15 09:00:00
+109,4K Webcam,Electronics,Logitech,6499.00,2026-10-15 09:00:00
+110,Noise Cancelling Headphones,Electronics,Sony,9990.00,2026-10-15 09:00:00
+111,Cotton T-Shirt,Fashion,Roadster,499.00,2026-10-15 09:00:00
+112,Slim Fit Jeans,Fashion,Levis,2299.00,2026-10-15 09:00:00
+113,Running Shoes,Fashion,Puma,3499.00,2026-10-15 09:00:00
+114,Kurta Set,Fashion,Biba,1899.00,2026-10-15 09:00:00
+115,Leather Wallet,Fashion,Tommy Hilfiger,1599.00,2026-10-15 09:00:00
+116,Sunglasses,Fashion,Fastrack,1299.00,2026-10-15 09:00:00
+117,Hoodie,Fashion,H&M,1499.00,2026-10-15 09:00:00
+118,Sports Socks (3 pack),Fashion,Nike,699.00,2026-10-15 09:00:00
+119,Analog Watch,Fashion,Titan,3995.00,2026-10-15 09:00:00
+120,Non-Stick Pan,Home & Kitchen,Prestige,1199.00,2026-10-15 09:00:00
+121,Pressure Cooker 5L,Home & Kitchen,Hawkins,2399.00,2026-10-15 09:00:00
+122,Mixer Grinder,Home & Kitchen,Bajaj,3299.00,2026-10-15 09:00:00
+123,Air Fryer,Home & Kitchen,Philips,7999.00,2026-10-15 09:00:00
+124,Water Bottle 1L,Home & Kitchen,Milton,449.00,2026-10-15 09:00:00
+125,Bedsheet Double,Home & Kitchen,Bombay Dyeing,1299.00,2026-10-15 09:00:00
+126,LED Desk Lamp,Home & Kitchen,Wipro,1099.00,2026-10-15 09:00:00
+127,Storage Containers (6),Home & Kitchen,Tupperware,999.00,2026-10-15 09:00:00
+128,Electric Kettle,Home & Kitchen,Pigeon,899.00,2026-10-15 09:00:00
+129,Atomic Habits,Books,Penguin,499.00,2026-10-15 09:00:00
+130,Rich Dad Poor Dad,Books,Plata,399.00,2026-10-15 09:00:00
+131,The Psychology of Money,Books,Jaico,349.00,2026-10-15 09:00:00
+132,Ikigai,Books,Penguin,399.00,2026-10-15 09:00:00
+133,Deep Work,Books,Piatkus,450.00,2026-10-15 09:00:00
+134,Clean Code,Books,Pearson,899.00,2026-10-15 09:00:00
+135,Designing Data-Intensive Applications,Books,O'Reilly,1499.00,2026-10-15 09:00:00
+136,SQL for Data Analysis,Books,O'Reilly,1299.00,2026-10-15 09:00:00
+137,Basmati Rice 5kg,Grocery,India Gate,699.00,2026-10-15 09:00:00
+138,Green Tea (100 bags),Grocery,Lipton,499.00,2026-10-15 09:00:00
+139,Almonds 500g,Grocery,Happilo,549.00,2026-10-15 09:00:00
+140,Olive Oil 1L,Grocery,Figaro,899.00,2026-10-15 09:00:00
+141,Dark Chocolate,Grocery,Amul,120.00,2026-10-15 09:00:00
+142,Instant Coffee 200g,Grocery,Nescafe,599.00,2026-10-15 09:00:00
+143,Masala Oats,Grocery,Saffola,199.00,2026-10-15 09:00:00
+144,Honey 500g,Grocery,Dabur,249.00,2026-10-15 09:00:00
+145,Face Wash,Beauty,Himalaya,199.00,2026-10-15 09:00:00
+146,Sunscreen SPF 50,Beauty,Lakme,399.00,2026-10-15 09:00:00
+147,Hair Oil,Beauty,Parachute,249.00,2026-10-15 09:00:00
+148,Perfume 100ml,Beauty,Fogg,549.00,2026-10-15 09:00:00
+149,Beard Trimmer,Beauty,Philips,1799.00,2026-10-15 09:00:00
+150,Moisturiser,Beauty,Nivea,299.00,2026-10-15 09:00:00
+151,Lipstick,Beauty,Maybelline,499.00,2026-10-15 09:00:00
+152,Shampoo 650ml,Beauty,Dove,599.00,2026-10-15 09:00:00
+153,Yoga Mat,Sports,Boldfit,699.00,2026-10-15 09:00:00
+154,Dumbbells 5kg Pair,Sports,Kore,1499.00,2026-10-15 09:00:00
+155,Cricket Bat,Sports,SG,2999.00,2026-10-15 09:00:00
+156,Football,Sports,Nivia,799.00,2026-10-15 09:00:00
+157,Skipping Rope,Sports,Strauss,249.00,2026-10-15 09:00:00
+158,Badminton Racket,Sports,Yonex,1899.00,2026-10-15 09:00:00
+159,Cycling Gloves,Sports,Decathlon,599.00,2026-10-15 09:00:00
+160,Protein Shaker,Sports,Boldfit,299.00,2026-10-15 09:00:00
