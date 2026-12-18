@@ -145,6 +145,13 @@ Some chapters demonstrate alternative processing approaches. Review their commen
 
 ## Project Status
 
+The 12 core SQL implementation scripts, supporting documentation,
+architecture diagrams, data dictionary, and Snowflake execution
+evidence have been added to the repository.
+
+The project demonstrates an end-to-end Snowflake data engineering
+workflow, from raw data ingestion to business analytics.
+
 The 12 core SQL implementation scripts have been created. Supporting documentation, architecture diagrams, data dictionary, and execution evidence are being prepared.
 
 ## Author
